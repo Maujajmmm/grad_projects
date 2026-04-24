@@ -1,0 +1,59 @@
+# Ignore everything
+*
+
+# Allow specific folders AND their contents
+!happy_investing/
+!happy_investing/**
+
+!InverseNet/
+!InverseNet/**
+
+!flux_network/
+!flux_network/**
+
+!Classification_project/
+!Classification_project/**
+
+!Balanced_trainer/
+!Balanced_trainer/**
+
+
+
+!neural_networks_class/
+!neural_networks_class/**
+
+
+
+!Optimal Control/
+!Optimal Control/**
+
+
+!CS EXTRA CREDIT ASSIGNMENT/
+!CS EXTRA CREDIT ASSIGNMENT/**
+
+Classification_project/cleanedheart.csv
+*.csv
+
+# Allow specific files
+!PDE_project.py
+!sandp_leveraged_vs_non_leveraged.py
+
+# Allow git essentials
+!.gitignore
+!README.md
+
+Computer Vision/data/
+*.tar.gz
+
+
+# Ignore junk explicitly
+.idea/
+class/
+Dissertation/
+venv/
+lib/
+__pycache__/
+*.zip
+*.gif
+*.png
+*.csv
